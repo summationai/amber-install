@@ -18,7 +18,7 @@ set -eu
 umask 022
 
 # Filled when the installer is published. While any is still a placeholder, the installer changes nothing.
-RELEASES_URL='@RELEASES_URL@'
+RELEASES_URL='https://releases.ac0.app'
 RELEASE_KEY='ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGd7tkE6sNL/YmRxaWt8ftZRiv5gsI6O1DQs1Y8EHzn3'
 DOOR_URL='@DOOR_URL@'
 DOOR_NAME='@DOOR_NAME@'
